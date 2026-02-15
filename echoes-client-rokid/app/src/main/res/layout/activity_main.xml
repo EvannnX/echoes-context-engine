@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Echoes AR Overlay Layout
+    ========================
+    Layers:
+    1. Camera preview (full screen background)
+    2. HUD overlay (crosshair + subtitle, transparent)
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent">
+
+    <!-- Camera preview (fills entire screen) -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/preview_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- AR HUD overlay (crosshair + subtitles, drawn on top) -->
+    <com.echoes.glass.ui.HUDOverlay
+        android:id="@+id/hud_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</FrameLayout>
